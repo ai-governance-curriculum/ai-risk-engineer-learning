@@ -39,7 +39,7 @@ Each row is a sibling org: what you hand them, what they hand you, and the role 
 
 | Org | You hand them | They hand you | Your nearest counterpart |
 |-----|---------------|---------------|--------------------------|
-| AI Workforce | Clear rules on what may be shared with which tools, and which uses need review, written so people can follow them | How AI is actually being used on the ground, including the shadow uses policy hasn't caught up with | [AI-Assisted Software Engineer](https://github.com/ai-workforce-curriculum/ai-assisted-software-engineer-learning) |
+| AI Workforce | Clear rules on what may be shared with which tools, and which uses need review, written so people can follow them | How AI is actually being used on the ground, including the shadow uses policy hasn't caught up with | [AI Workflow Specialist](https://github.com/ai-workforce-curriculum/ai-workflow-specialist-learning) |
 | AI Startup | A defensible position for customers, regulators, and investors, and early warning on uses that would sink the company | The company's risk appetite, target markets, and customer commitments that set the compliance bar | [Startup Operations & Governance](https://github.com/ai-startup-curriculum/startup-operations-governance-curriculum) |
 | AI Engineering | Risk tiers, guardrail requirements, and red-team findings to fix before (and after) launch | System descriptions, eval results, and guardrail designs for each AI feature, plus incident reports when something goes wrong | [Agentic AI Developer](https://github.com/ai-engineering-curriculum/agentic-ai-developer-learning) |
 | ML Engineering | Data-use rules, documentation standards, and the risk-based evaluation bar a model must clear | Data provenance, model cards, training-data documentation, and evaluation results they can audit | [Machine Learning Engineer](https://github.com/ml-engineering-curriculum/ml-engineer-learning) |
@@ -48,7 +48,7 @@ Each row is a sibling org: what you hand them, what they hand you, and the role 
 ## Your ladder
 
 - **Before this role:** [AI Governance Analyst](https://github.com/ai-governance-curriculum/ai-governance-analyst-learning)
-- **After this role:** [AI Privacy Engineer](https://github.com/ai-governance-curriculum/ai-privacy-engineer-learning)
+- **After this role:** [AI Agent Governance Engineer](https://github.com/ai-governance-curriculum/ai-agent-governance-engineer-learning), [AI Privacy Engineer](https://github.com/ai-governance-curriculum/ai-privacy-engineer-learning)
 
 ## Scenario: One model upgrade, six orgs
 
